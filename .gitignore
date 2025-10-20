@@ -1,0 +1,16 @@
+# course config files
+*.yaml
+
+# gradle
+.gradle/
+build
+
+
+# idea config
+.idea
+
+# old stages
+/Building the Naive RAG/*
+!/Building the Naive RAG/task/
+/Building the Naive RAG/task/*
+!/Building the Naive RAG/task/main.py
